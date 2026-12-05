@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Soriano, Jazzmin Khyle S. | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Lobster&family=Montserrat:wght@500;700&family=Pacifico&family=Permanent+Marker&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-texture" aria-hidden="true"></div>
+<main id="viewport">
+  <div id="stage">
+    <div id="track">
+
+      <section class="screen active" id="home" aria-label="Home">
+        <div class="slab"></div>
+        <img class="art" src="https://i.postimg.cc/dtQxZ1gc/Kitsunee.png" alt="">
+        <div class="chevrons top left"></div>
+        <div class="chevrons bottom right"></div>
+        <svg class="art" viewBox="0 0 1240 696"><text class="title" x="30" y="132" font-size="80" data-bind="siteName">Jazzmin Soriano</text></svg>
+        <nav aria-label="Main">
+          <a class="menu-btn" href="#about" style="--x:841px;--y:155px">About Me</a>
+          <a class="menu-btn" href="#contact" style="--x:811px;--y:274px">Contact Me</a>
+          <a class="menu-btn" href="#projects" style="--x:776px;--y:393px">My Projects</a>
+          <a class="menu-btn" href="#extra" style="--x:754px;--y:512px">Extra</a>
+        </nav>
+      </section>
+
+      <section class="screen" id="about" aria-label="About me">
+        <div class="side"></div>
+        <div class="diag"><div class="chevrons down"></div></div>
+        <svg class="art" viewBox="0 0 1240 696"><text class="title" transform="translate(887 273) rotate(64)" text-anchor="middle" y="28" font-size="118" textLength="520" lengthAdjust="spacingAndGlyphs">About me</text></svg>
+        <img class="art" src="https://i.postimg.cc/9FHMY3cH/Sakurai.png" alt="">
+        <h2 id="about-name">Jazzmin Soriano</h2>
+        <div id="topics"></div>
+        <div id="detail" aria-live="polite"></div>
+        <a class="back" href="#home"></a>
+      </section>
+
+      <section class="screen" id="contact" aria-label="Contact me">
+        <div class="chevrons top left"></div>
+        <div class="chevrons bottom right"></div>
+        <img class="art" src="https://i.postimg.cc/QX8Fzr1Z/Leooooo.png" alt="">
+        <div id="contacts"></div>
+        <a class="back" href="#home"></a>
+        <div id="toast" role="status"></div>
+      </section>
+
+      <section class="screen" id="projects" aria-label="My projects">
+        <div class="side"></div>
+        <div class="diag"><div class="chevrons down"></div></div>
+        <svg class="art" viewBox="0 0 1240 696"><text class="title" font-size="90"><tspan x="12" y="97">My</tspan><tspan x="12" y="204" textLength="272" lengthAdjust="spacingAndGlyphs">Projects</tspan></text></svg>
+        <div id="cards"></div>
+        <button class="arrow prev" aria-label="Previous projects"></button>
+        <button class="arrow next" aria-label="Next projects"></button>
+        <div id="page"></div>
+        <a class="back" href="#home"></a>
+      </section>
+
+    </div>
+  </div>
+</main>
+<div id="gallery" role="dialog" aria-modal="true" aria-label="Project gallery" hidden>
+  <button type="button" class="gallery-close" aria-label="Close gallery">&times;</button>
+  <button type="button" class="gallery-nav prev" aria-label="Previous image">&lsaquo;</button>
+  <figure class="gallery-stage">
+    <img id="gallery-img" src="" alt="">
+    <figcaption id="gallery-caption"></figcaption>
+    <a id="gallery-link" href="#" target="_blank" rel="noopener" hidden>Open Link</a>
+  </figure>
+  <button type="button" class="gallery-nav next" aria-label="Next image">&rsaquo;</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
